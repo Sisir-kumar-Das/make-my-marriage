@@ -39,6 +39,7 @@ See `docs/PROJECT_STATUS.md` for progress, and `README.md`, `docs/DEVELOPMENT.md
 
 - Do NOT change functional code (any source, test or script behavior in `apps/`, `scripts/`) until the owner (Sisir) explicitly says to make code changes. Always discuss the proposed change with the owner first.
 - Do NOT commit or push until the owner explicitly says so.
+- Owner-only merges (22 November 2026): once authorized, agents may push a feature branch and open or update its pull request, then report the checks to Sisir. Sisir merges the PR himself. Agents must not merge PRs, enable auto-merge, enqueue a merge or push directly to `main`.
 - Allowed without asking: analyzing/reading code, and editing documentation such as `AGENTS.md` and `docs/PROJECT_STATUS.md`.
 - This applies to every agent in this project (main developer, Code Reviewer, Manual Tester). It overrides any earlier implicit authorization; a prior approval does not carry over to new changes.
 

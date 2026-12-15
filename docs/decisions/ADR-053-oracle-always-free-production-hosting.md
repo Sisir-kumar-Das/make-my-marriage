@@ -2,7 +2,7 @@
 
 Date: 20 November 2026
 
-Status: Hosting approach approved by Sisir. The Micro passed the private Linux runtime trial. Production verification is pending.
+Status: The approved Oracle Micro production release is live. The first automatic release completed on 22 November 2026.
 
 ## Decision
 
@@ -14,7 +14,7 @@ Use a fresh production database with database-scoped Atlas credentials and the a
 
 The initial A1 launch in Hyderabad returned a capacity error. The owner launched an AMD `VM.Standard.E2.1.Micro` with 1 GB RAM for evaluation. On 21 November the owner reported that both apps passed the loopback smoke checks and five concurrent homepage requests with 551 MiB available RAM afterward. Verify signed-in use, provider connections and background work before opening production access.
 
-The owner registered `make-my-marriage-easy.duckdns.org` and enabled Oracle ingress on TCP 80 and 443. On 21 November Codex verified that its A record points to the Oracle VM and that Caddy serves a fixed test message over HTTPS with a trusted Let's Encrypt certificate. Ubuntu's web rules and the Caddy service are enabled at startup. App routing and the production release are pending.
+The owner registered `make-my-marriage-easy.duckdns.org` and enabled Oracle ingress on TCP 80 and 443. On 21 November Codex verified that the A record points to the VM and Caddy served the test page over HTTPS with a trusted Let's Encrypt certificate. On 22 November the first automatic release switched Caddy to the application. The firewall, Caddy, web service and API service are enabled at startup.
 
 ## Release flow
 
