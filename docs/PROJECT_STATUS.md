@@ -1,10 +1,12 @@
 # Make My Marriage — Project status
 
-Last updated: 20 November 2026
+Last updated: 15 December 2026
 
 This is the working handoff for development progress. Update it after each major feature or milestone so another agent can continue from the current checkpoint. Completed means implemented and checked locally; it does not imply deployment or a Git commit.
 
 ## Current checkpoint
+
+15 December V1 sign-off — Sisir closed active development at V1 and paused V2 to V5. The final state, open items and steps for resuming are in [V1_SIGN_OFF.md](V1_SIGN_OFF.md).
 
 20 November DEV handoff — Sisir accepted the local wedding deletion/restoration walkthrough after the rate-limit feedback fix, then explicitly authorized committing and pushing the pending Wedding Settings date, cover and overview changes, wedding lifecycle and follow-ups, and the Next.js 16.4.5 patch to DEV. Codex reran all 333 native tests, lint and all three localhost smoke groups successfully on the handoff snapshot. See the dated verification entries below for isolated production build, browser and database coverage. The untracked Claude launcher stays local.
 
